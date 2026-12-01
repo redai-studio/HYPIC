@@ -113,10 +113,14 @@ Four hybrid linear+full-attention models are wired into the examples:
 ## Citation
 
 ```bibtex
-@article{liu2026hypic,
-  title={HYPIC: Accelerating Hybrid-Attention LLM Serving with Position-Independent Caching},
+@inproceedings{liu2026hypic,
+  title={{HYPIC}: Position-Independent Caching for Hybrid-Attention {LLM} Serving},
   author={Liu, Yifei and Wu, Juntong and Liu, Yang and Hu, Junhao and Li, Minghao and Chen, Xiaoxu and Chen, Weihang},
-  journal={arXiv preprint arXiv:2607.01299},
-  year={2026}
+  booktitle={Proceedings of the 2026 ACM SIGOPS Annual Technical Conference},
+  year={2026},
+  publisher={ACM},
+  pages={1990--2005},
+  doi={10.1145/3828523.3857127},
+  url={https://doi.org/10.1145/3828523.3857127}
 }
 ```

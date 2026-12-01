@@ -1,5 +1,7 @@
 # HYPIC: Accelerating Hybrid-Attention LLM Serving with Position-Independent Caching
 
+> **Maintenance notice:** This repository is no longer maintained. Development continues in [Nebula](https://github.com/redai-studio/Nebula).
+
 [![arXiv](https://img.shields.io/badge/arXiv-2607.01299-b31b1b.svg)](https://arxiv.org/abs/2607.01299)
 
 HYPIC is the first serving system to bring position-independent caching (PIC) to hybrid-attention LLMs. Existing PIC reuses per-token KV cache, but hybrid stacks are mostly linear-attention layers that expose only a per-request recurrent state — so prior PIC primitives don't transfer. HYPIC closes this gap.
